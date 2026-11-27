@@ -1,0 +1,13 @@
+tier,ch,installs,rev30_per_install,payer30_pct
+1,organic,4373,3.853,18.98
+1,paid_social,3970,3.305,18.66
+1,paid_video,1432,3.588,18.3
+2,organic,3329,2.486,14.06
+2,paid_social,2914,2.208,13.35
+2,paid_video,1106,2.398,13.2
+3,organic,2873,1.861,10.02
+3,paid_social,2505,1.748,10.74
+3,paid_video,1982,1.777,10.34
+4,organic,2373,1.041,7.46
+4,paid_social,2122,1.08,7.16
+4,paid_video,8510,1.179,7.0

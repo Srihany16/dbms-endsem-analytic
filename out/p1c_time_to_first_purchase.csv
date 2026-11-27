@@ -1,0 +1,9 @@
+bucket,players,pct_of_cohort
+a) day 0,276,1.4
+b) day 1,186,0.94
+c) day 2-3,264,1.34
+d) day 4-7,477,2.42
+e) day 8-14,555,2.81
+f) day 15-30,845,4.28
+g) day 31-60,1067,5.41
+z) not within 60d,16061,81.4

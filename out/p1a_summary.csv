@@ -1,0 +1,4 @@
+platform,avg_dau,total_gross,total_refunds,pooled_arpdau,avg_payer_pct
+ALL,5582.0,217593.0,-3250.0,0.3248,2.271
+Android,3831.0,113108.0,-1631.0,0.246,1.725
+iOS,1751.0,104485.0,-1619.0,0.4973,3.381

@@ -1,0 +1,9 @@
+# raw extracts and derived data are not committed (grader has them; see README)
+data/
+csv/
+*.duckdb
+*.duckdb.tmp/
+*.wal
+__pycache__/
+deck/*.pdf
+deck/slide-*.jpg
